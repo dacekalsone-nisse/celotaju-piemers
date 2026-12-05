@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistiskā populācija — mazs piemērs</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; color: #1f2933; line-height: 1.5; }
+  h1 { font-size: 1.5rem; margin-bottom: .25rem; }
+  .ievads { color: #52606d; margin-top: 0; }
+  .kartite { border: 1px solid #d9e2ec; border-radius: 8px; padding: 1rem; margin: 1rem 0; }
+  .kartite h2 { font-size: 1.05rem; margin: .4rem 0; }
+  .atzime { display: inline-block; font-size: .8rem; padding: .1rem .5rem; border-radius: 999px; }
+  .saskan   { background: #e3f6ea; color: #1e6b3a; }
+  .dalejs   { background: #fff4d6; color: #8a5a00; }
+  .eksperts { background: #e8e6fb; color: #4b3fa8; }
+  .avoti { font-size: .9rem; color: #52606d; margin: .5rem 0 0; padding-left: 1.2rem; }
+</style>
+</head>
+<body>
+
+<h1>Statistiskā populācija</h1>
+<p class="ievads">Mazs piemērs no tūrisma metadatu salīdzinājuma: 5 konstatējumi par 2. tēmu.
+Avoti: B — Eurostat kopējie metadati, C — Latvija Eurostat ziņojumā, D — Latvijas nacionālie metadati.</p>
+
+<div class="kartite">
+  <span class="atzime dalejs">daļēji atspoguļots</span>
+  <h2>T2-01. Statistiskā vienība: mājoklis pret personu/braucienu</h2>
+  <p>Atšķirīgs tvērums, nav pretruna: D, šķiet, nosauc atlases vienību. Jāatšķir statistiskā, atlases un ziņošanas vienība.</p>
+  <ul class="avoti">
+    <li>B 3.5: “the statistical unit is the individual”</li>
+    <li>C 3.5.1: “the individual”; “tourism trip”</li>
+    <li>D 3 Statistiskā vienība: “Privātie mājokļi”</li>
+  </ul>
+</div>
+
+<div class="kartite">
+  <span class="atzime saskan">saskan</span>
+  <h2>T2-02. Mērķa populācija: 15+ privātajos mājokļos</h2>
+  <p>Saturiski sakrīt.</p>
+  <ul class="avoti">
+    <li>B 3.6: “all residents… aged 15 or over”</li>
+    <li>C 3.6.2: “aged 15 and over, residing in private households”</li>
+    <li>D 3 Ģenerālkopa: “vismaz 15 gadus veci un dzīvo privātajos mājokļos”</li>
+  </ul>
+</div>
+
+<div class="kartite">
+  <span class="atzime eksperts">vajadzīgs eksperta lēmums</span>
+  <h2>T2-03. Vecuma atskaites brīdis</h2>
+  <p>Divi formulējumi par vecuma brīdi. Jānosaka, kurš ir spēkā.</p>
+  <ul class="avoti">
+    <li>B: nav analogas vecuma brīža norādes</li>
+    <li>C 13.3.1.1: “at least 15 years old during the reporting period”</li>
+    <li>D: “apsekojuma perioda (mēneša) sākumā”</li>
+  </ul>
+</div>
+
+<div class="kartite">
+  <span class="atzime eksperts">vajadzīgs eksperta lēmums</span>
+  <h2>T2-04. Ziņošanas vienība (viena persona par mājsaimniecību)</h2>
+  <p>Nepārbaudīts: D definīcijas nav pieejamas. Secinājums netiek izmantots priekšlikumā.</p>
+  <ul class="avoti">
+    <li>B: nav analogas ziņošanas vienības norādes</li>
+    <li>C 3.5.3: “One person for all household members”</li>
+    <li>D: termins “Privātā mājsaimniecība” tikai kā virsraksts</li>
+  </ul>
+</div>
+
+<div class="kartite">
+  <span class="atzime saskan">saskan</span>
+  <h2>T2-05. Populācijas jēdziens nosaukts gan Eurostat, gan nacionālajā tekstā</h2>
+  <p>Abi min patstāvīgos iedzīvotājus privātajos mājokļos.</p>
+  <ul class="avoti">
+    <li>B 3.6: “consists of all residents”</li>
+    <li>C 13.3.1.1: “Latvian residents, who live in private households”</li>
+    <li>D 3: “Latvijas patstāvīgie iedzīvotāji”</li>
+  </ul>
+</div>
+
+</body>
+</html>
